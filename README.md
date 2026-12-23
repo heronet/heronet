@@ -18,8 +18,8 @@ I wrote and maintain two drivers in [Industrial I/O (IIO)](https://github.com/to
 | --- | ---: | --- |
 | [Mainline commits authored](https://github.com/torvalds/linux/commits/master/?author=heronet) | **8** | [`76fde0f9eacc`](https://github.com/torvalds/linux/commit/76fde0f9eacce64938f669d1bcafbef1e4b54417) |
 | Mainline commits with my Reviewed-by | **5** | [`309bd0104163`](https://github.com/torvalds/linux/commit/309bd01041636b587bcb424b243640b448bd62f7) |
-| [Patches reviewed](https://www.sirat.me/#reviews) | **20** | [Thread](https://lore.kernel.org/all/179778047719.1837.8498604887221919514.b4-review%40b4/) |
-| [Mailing-list threads participated in](https://www.sirat.me/#reviews) | **48** | [Thread](https://lore.kernel.org/all/179778047719.1837.8498604887221919514.b4-review%40b4/) |
+| [Patches reviewed](https://www.sirat.me/#reviews) | **21** | [Thread](https://lore.kernel.org/all/179810890284.2769.16108000460076446546.b4-review%40b4/) |
+| [Mailing-list threads participated in](https://www.sirat.me/#reviews) | **49** | [Thread](https://lore.kernel.org/all/179810890284.2769.16108000460076446546.b4-review%40b4/) |
 
 <sub>Series reviews cover all patches in that revision. Threads include reviews and discussions. Mainline credits are counted separately in torvalds/linux.</sub>
 <!-- mainline:end -->
